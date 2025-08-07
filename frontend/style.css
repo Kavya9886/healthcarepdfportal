@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center; 
+  align-items: center;    
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  background-color: antiquewhite;
+}
+
+form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+
+button {
+  margin: 5px;
+  padding: 6px 12px;
+  cursor: pointer;
+  background-color: rgb(200, 16, 84);
+  border: 50%;
+}
+button:hover{
+    background-color: green;
+}
+
+.file-item {
+  margin: 10px 0;
+  padding: 10px;
+  border: 1px solid #ccc;
+  background: #f9f9f9;
+}
+.download{
+    background-color: blue;
+}
